@@ -14,27 +14,36 @@ zoosewu 的專案介紹站（GitHub Pages：`https://zoosewu.github.io/apex-code
 - **fork**：`upstream` 填 GitHub 上的 fork 來源；waypoint 由使用者認定為原創，`upstream` 保持 `null`。
 - **連結**：一律指向 `zoosewu` 的 repo（包含 waypoint）。
 
+## 接入指引的維護（docs/INTEGRATION.md、docs/SCREENSHOTS.md）
+
+各專案依這兩份指引接入。使用者的要求：**指引盡量相容、避免更新；各專案只做必要的調整，其他都由 apex-code 負責。**
+
+- **能在 apex-code 做的就不要推給專案**：縮放、裁切、轉檔、檔名正規化、介紹文字、相容舊格式，一律在同步時處理。
+- **改指引前先判斷專案需不需要做事**：
+  - 不需要（文字修正、補充說明、放寬規格、apex-code 能處理的變更）→ 直接改，不升版，不通知。
+  - 需要 → 先問自己能不能改成 apex-code 處理；真的不行才升版：
+    1. `tools/sources.json` 的 `integrationVersion` 加一，INTEGRATION.md 的「目前的指引版本」、段落範本的標記同步改。
+    2. 在 INTEGRATION.md「變更紀錄」寫新版本與「專案要做的事」（只列必要動作）。
+    3. 舊格式在 apex-code 這邊繼續相容，不要求專案重做已完成的部分。
+- **升版後一定要提醒使用者**：列出需要更新的專案（`py tools/audit.py` 中版本落後的），並給可以直接貼到各專案的一句話：
+  「更新 apex-code 指引（https://github.com/zoosewu/apex-code/blob/main/docs/INTEGRATION.md）」。
+  提醒前確認指引已 push，否則各專案讀不到新版。
+- **使用者說各專案改完後一定要檢查**：執行 `py tools/audit.py`（已 push 的話加 `--remote`），逐一回報通過與未通過的專案及原因。
+- 舊版段落 `## 作品集（apex-code）`（沒有版本標記）視為 v1，`tools/audit.py` 已相容。
+
 ## 同步流程（使用者說「更新 <id>」或「全部更新」）
 
-1. 從下表找到來源。有本機路徑就讀本機，沒有就讀 GitHub（`https://api.github.com/repos/zoosewu/<id>`、README、Releases）。
+1. 從 `tools/sources.json` 找到來源。有本機路徑就讀本機，沒有就讀 GitHub（`https://api.github.com/repos/zoosewu/<id>`、README、Releases）。
 2. 讀 README（含英文版）、版本設定檔（`Cargo.toml` / `package.json`）、`git log -1`、最新 Release。
 3. 更新 `tagline`、`description`（中英）、`platforms`、`stack`、`version`（最新 Release tag，沒有就 `null`）、
    `license`、`install`、`updatedAt`（最後一次 commit 日期）。
-4. 截圖：依 [docs/SCREENSHOTS.md](docs/SCREENSHOTS.md) 從 `<專案>/docs/screenshots/` 複製到 `screenshots/<id>/`，
+4. 截圖：先跑 `py tools/audit.py` 確認該專案通過。依 [docs/SCREENSHOTS.md](docs/SCREENSHOTS.md) 從 `<專案>/docs/screenshots/`
+   複製到 `screenshots/<id>/`，必要時縮放到 1280 寬、裁成 16:10（指引只要求接近 16:10），
    檔名正規化為 `NN-<說明>.<zh-TW|en>.<ext>`（無語言的圖兩個語言指向同一檔），讀 `captions.json` 寫入 `screenshots`，填實際寬高。
+   未 commit 的截圖不要同步，先提醒使用者到該專案 commit。
 5. 用 `py tools/check.py` 驗證格式，再本機預覽（`py -m http.server`）確認卡片顯示正常。
 6. 回報變更內容；commit / push 依使用者指示。
 
 ## 專案來源
 
-| id | 本機路徑 | 備註 |
-|---|---|---|
-| zing-explore | `../folder` | 有英文、日文 README |
-| zoo-type | `../zct` | |
-| zoo-downloader | `../zoo-downloader` | 截圖目前取自 `store/screenshots/`；README 部分內容過時 |
-| waypoint | `../waypoint` | 程式在 `waypoint/` 子資料夾；GitHub 上是 I321I/waypoint 的 fork，但視為原創 |
-| z-overlay | `../zOverlay` | |
-| kara-creator | `../kara-creator` | 自架，無 Release |
-| zkaraver | `../karaver` | 自架，Docker 映像在 ghcr.io，無 Release |
-| vscode-project-manager | （僅 GitHub） | fork 自 alefragnani/vscode-project-manager，預設分支 master |
-| ani-gamer-history | （僅 GitHub） | Tampermonkey 腳本，tag 沒有 `v` 前綴，預設分支 master |
+`tools/sources.json`：每個專案的本機路徑（`null` = 只在 GitHub）、預設分支、備註。新增專案時同時加進這裡和 `api/v1/projects.json`。

@@ -21,7 +21,12 @@
 - [x] git init + commit
 - [ ] 建立 GitHub repo `zoosewu/apex-code`、push、開啟 Pages（使用者）
 - [x] docs/INTEGRATION.md：給各專案的單一入口（截圖 + CLAUDE.md 段落 + 回報）
-- [ ] 各專案依 INTEGRATION.md 補截圖後同步
+- [x] 指引版本化（apex-code-integration 標記、變更紀錄）、相容舊段落、放寬截圖規格
+- [x] tools/audit.py + tools/sources.json：檢查各專案接入狀態（含反向測試）
+- [x] CLAUDE.md：指引維護規則（升版 → 提醒；改完 → audit）
+- [ ] 各專案接入：已完成 zing-explore、zoo-type、zoo-downloader、z-overlay、zkaraver（karaver 尚未 commit）；
+      未做 waypoint、kara-creator、vscode-project-manager、ani-gamer-history
+- [ ] 同步各專案截圖進 API
 - [ ] 使用者指定正式排序
 - [ ] 決定給其他專案的渲染方式（元件／純文字）
 

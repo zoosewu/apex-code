@@ -1,0 +1,14 @@
+{
+  "integrationVersion": 1,
+  "projects": [
+    { "id": "zing-explore", "local": "../folder", "branch": "master", "note": "有英文、日文 README" },
+    { "id": "zoo-type", "local": "../zct", "branch": "main" },
+    { "id": "zoo-downloader", "local": "../zoo-downloader", "branch": "main", "note": "截圖暫取自 store/screenshots/；README 部分內容過時" },
+    { "id": "waypoint", "local": "../waypoint", "branch": "master", "note": "程式在 waypoint/ 子資料夾；GitHub 上是 I321I/waypoint 的 fork，但視為原創" },
+    { "id": "z-overlay", "local": "../zOverlay", "branch": "main" },
+    { "id": "kara-creator", "local": "../kara-creator", "branch": "main", "note": "自架，無 Release" },
+    { "id": "zkaraver", "local": "../karaver", "branch": "main", "note": "自架，Docker 映像在 ghcr.io，無 Release" },
+    { "id": "vscode-project-manager", "local": null, "branch": "master", "note": "fork 自 alefragnani/vscode-project-manager" },
+    { "id": "ani-gamer-history", "local": null, "branch": "master", "note": "Tampermonkey 腳本，tag 沒有 v 前綴" }
+  ]
+}
