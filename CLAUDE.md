@@ -37,10 +37,11 @@ zoosewu 的專案介紹站（GitHub Pages：`https://zoosewu.github.io/apex-code
 2. 讀 README（含英文版）、版本設定檔（`Cargo.toml` / `package.json`）、`git log -1`、最新 Release。
 3. 更新 `tagline`、`description`（中英）、`platforms`、`stack`、`version`（最新 Release tag，沒有就 `null`）、
    `license`、`install`、`updatedAt`（最後一次 commit 日期）。
-4. 截圖：先跑 `py tools/audit.py` 確認該專案通過。依 [docs/SCREENSHOTS.md](docs/SCREENSHOTS.md) 從 `<專案>/docs/screenshots/`
-   複製到 `screenshots/<id>/`，必要時縮放到 1280 寬、裁成 16:10（指引只要求接近 16:10），
-   檔名正規化為 `NN-<說明>.<zh-TW|en>.<ext>`（無語言的圖兩個語言指向同一檔），讀 `captions.json` 寫入 `screenshots`，填實際寬高。
+4. 截圖：`py tools/sync_screenshots.py <id>`（指定分支用 `<id>@<branch>`）。腳本只同步通過 audit 的專案，
+   複製到 `screenshots/<id>/` 並改寫 `projects.json` 的 `screenshots`。
+   不是 16:10 或寬度超過 1280 的圖，要先縮放／裁切（腳本目前不處理，遇到時再補）。
    未 commit 的截圖不要同步，先提醒使用者到該專案 commit。
+   **發布前逐張檢查截圖**沒有個人資料（帳號、Token、真實路徑、Email）。
 5. 用 `py tools/check.py` 驗證格式，再本機預覽（`py -m http.server`）確認卡片顯示正常。
 6. 回報變更內容；commit / push 依使用者指示。
 

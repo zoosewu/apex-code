@@ -1,8 +1,11 @@
 {
   "$schema": "https://zoosewu.github.io/apex-code/api/v1/schema.json",
-  "apiVersion": "1.0.0",
+  "apiVersion": "1.0.1",
   "updatedAt": "2026-11-19",
-  "locales": ["zh-TW", "en"],
+  "locales": [
+    "zh-TW",
+    "en"
+  ],
   "projects": [
     {
       "id": "zing-explore",
@@ -17,8 +20,15 @@
       },
       "status": "active",
       "upstream": null,
-      "platforms": ["windows"],
-      "stack": ["Rust", "Win32", "Direct2D", "Lua"],
+      "platforms": [
+        "windows"
+      ],
+      "stack": [
+        "Rust",
+        "Win32",
+        "Direct2D",
+        "Lua"
+      ],
       "version": "v0.6.2",
       "license": "MIT",
       "links": {
@@ -29,10 +39,74 @@
         {
           "type": "download",
           "url": "https://github.com/zoosewu/zing-explore/releases/latest",
-          "label": { "zh-TW": "下載 Windows 版（zip）", "en": "Download for Windows (zip)" }
+          "label": {
+            "zh-TW": "下載 Windows 版（zip）",
+            "en": "Download for Windows (zip)"
+          }
         }
       ],
-      "screenshots": [],
+      "screenshots": [
+        {
+          "src": {
+            "zh-TW": "https://zoosewu.github.io/apex-code/screenshots/zing-explore/01-main-window.zh-TW.png",
+            "en": "https://zoosewu.github.io/apex-code/screenshots/zing-explore/01-main-window.en.png"
+          },
+          "caption": {
+            "zh-TW": "主視窗：樹狀列、檔案清單與資料夾大小",
+            "en": "Main window: folder tree, file list and folder sizes"
+          },
+          "width": 1280,
+          "height": 800
+        },
+        {
+          "src": {
+            "zh-TW": "https://zoosewu.github.io/apex-code/screenshots/zing-explore/02-thumbnails.zh-TW.png",
+            "en": "https://zoosewu.github.io/apex-code/screenshots/zing-explore/02-thumbnails.en.png"
+          },
+          "caption": {
+            "zh-TW": "縮圖檢視",
+            "en": "Thumbnail view"
+          },
+          "width": 1280,
+          "height": 800
+        },
+        {
+          "src": {
+            "zh-TW": "https://zoosewu.github.io/apex-code/screenshots/zing-explore/03-folder-compare.zh-TW.png",
+            "en": "https://zoosewu.github.io/apex-code/screenshots/zing-explore/03-folder-compare.en.png"
+          },
+          "caption": {
+            "zh-TW": "資料夾比對與同步",
+            "en": "Compare and sync folders"
+          },
+          "width": 1280,
+          "height": 800
+        },
+        {
+          "src": {
+            "zh-TW": "https://zoosewu.github.io/apex-code/screenshots/zing-explore/04-settings.zh-TW.png",
+            "en": "https://zoosewu.github.io/apex-code/screenshots/zing-explore/04-settings.en.png"
+          },
+          "caption": {
+            "zh-TW": "設定",
+            "en": "Settings"
+          },
+          "width": 1280,
+          "height": 800
+        },
+        {
+          "src": {
+            "zh-TW": "https://zoosewu.github.io/apex-code/screenshots/zing-explore/05-light-theme-preview.zh-TW.png",
+            "en": "https://zoosewu.github.io/apex-code/screenshots/zing-explore/05-light-theme-preview.en.png"
+          },
+          "caption": {
+            "zh-TW": "Fluent 淺色主題與預覽窗格",
+            "en": "Fluent light theme with the preview pane"
+          },
+          "width": 1280,
+          "height": 800
+        }
+      ],
       "related": [],
       "updatedAt": "2026-11-17"
     },
@@ -49,8 +123,15 @@
       },
       "status": "active",
       "upstream": null,
-      "platforms": ["windows", "macos"],
-      "stack": ["Rust", "TSF", "InputMethodKit"],
+      "platforms": [
+        "windows",
+        "macos"
+      ],
+      "stack": [
+        "Rust",
+        "TSF",
+        "InputMethodKit"
+      ],
       "version": "v0.1.4",
       "license": "MIT OR Apache-2.0",
       "links": {
@@ -61,10 +142,62 @@
         {
           "type": "download",
           "url": "https://github.com/zoosewu/zoo-type/releases/latest",
-          "label": { "zh-TW": "下載安裝檔（Windows / macOS）", "en": "Download installer (Windows / macOS)" }
+          "label": {
+            "zh-TW": "下載安裝檔（Windows / macOS）",
+            "en": "Download installer (Windows / macOS)"
+          }
         }
       ],
-      "screenshots": [],
+      "screenshots": [
+        {
+          "src": {
+            "zh-TW": "https://zoosewu.github.io/apex-code/screenshots/zoo-type/01-candidates.png",
+            "en": "https://zoosewu.github.io/apex-code/screenshots/zoo-type/01-candidates.png"
+          },
+          "caption": {
+            "zh-TW": "打字時的候選窗",
+            "en": "Candidate window while typing"
+          },
+          "width": 1280,
+          "height": 800
+        },
+        {
+          "src": {
+            "zh-TW": "https://zoosewu.github.io/apex-code/screenshots/zoo-type/02-typing-popup.png",
+            "en": "https://zoosewu.github.io/apex-code/screenshots/zoo-type/02-typing-popup.png"
+          },
+          "caption": {
+            "zh-TW": "組字區顯示按下的字母，注音與常用字顯示在小視窗",
+            "en": "Composition shows the typed keys; bopomofo and common characters appear in a popup"
+          },
+          "width": 1280,
+          "height": 800
+        },
+        {
+          "src": {
+            "zh-TW": "https://zoosewu.github.io/apex-code/screenshots/zoo-type/03-settings.png",
+            "en": "https://zoosewu.github.io/apex-code/screenshots/zoo-type/03-settings.png"
+          },
+          "caption": {
+            "zh-TW": "設定：一般",
+            "en": "Settings: General"
+          },
+          "width": 1280,
+          "height": 800
+        },
+        {
+          "src": {
+            "zh-TW": "https://zoosewu.github.io/apex-code/screenshots/zoo-type/04-appearance.png",
+            "en": "https://zoosewu.github.io/apex-code/screenshots/zoo-type/04-appearance.png"
+          },
+          "caption": {
+            "zh-TW": "設定：外觀，候選窗即時預覽",
+            "en": "Settings: Appearance with a live candidate window preview"
+          },
+          "width": 1280,
+          "height": 800
+        }
+      ],
       "related": [],
       "updatedAt": "2026-11-18"
     },
@@ -81,8 +214,18 @@
       },
       "status": "active",
       "upstream": null,
-      "platforms": ["windows", "macos", "linux", "browser"],
-      "stack": ["Rust", "Tauri", "React", "TypeScript"],
+      "platforms": [
+        "windows",
+        "macos",
+        "linux",
+        "browser"
+      ],
+      "stack": [
+        "Rust",
+        "Tauri",
+        "React",
+        "TypeScript"
+      ],
       "version": "v0.2.4",
       "license": null,
       "links": {
@@ -93,16 +236,22 @@
         {
           "type": "download",
           "url": "https://github.com/zoosewu/zoo-downloader/releases/latest",
-          "label": { "zh-TW": "下載（Windows / macOS / Linux / 瀏覽器擴充）", "en": "Download (Windows / macOS / Linux / browser extension)" }
+          "label": {
+            "zh-TW": "下載（Windows / macOS / Linux / 瀏覽器擴充）",
+            "en": "Download (Windows / macOS / Linux / browser extension)"
+          }
         }
       ],
       "screenshots": [
         {
           "src": {
-            "zh-TW": "https://zoosewu.github.io/apex-code/screenshots/zoo-downloader/01-list.zh-TW.png",
-            "en": "https://zoosewu.github.io/apex-code/screenshots/zoo-downloader/01-list.en.png"
+            "zh-TW": "https://zoosewu.github.io/apex-code/screenshots/zoo-downloader/01-downloads.zh-TW.png",
+            "en": "https://zoosewu.github.io/apex-code/screenshots/zoo-downloader/01-downloads.en.png"
           },
-          "caption": { "zh-TW": "下載清單", "en": "Download list" },
+          "caption": {
+            "zh-TW": "下載清單：多線程分段下載、分類與佇列",
+            "en": "Download list: segmented downloads, categories and queue"
+          },
           "width": 1280,
           "height": 800
         },
@@ -111,7 +260,10 @@
             "zh-TW": "https://zoosewu.github.io/apex-code/screenshots/zoo-downloader/02-details.zh-TW.png",
             "en": "https://zoosewu.github.io/apex-code/screenshots/zoo-downloader/02-details.en.png"
           },
-          "caption": { "zh-TW": "下載詳情", "en": "Download details" },
+          "caption": {
+            "zh-TW": "任務詳細資訊與分段進度",
+            "en": "Task details and segment progress"
+          },
           "width": 1280,
           "height": 800
         },
@@ -120,7 +272,22 @@
             "zh-TW": "https://zoosewu.github.io/apex-code/screenshots/zoo-downloader/03-add.zh-TW.png",
             "en": "https://zoosewu.github.io/apex-code/screenshots/zoo-downloader/03-add.en.png"
           },
-          "caption": { "zh-TW": "新增下載", "en": "Add a download" },
+          "caption": {
+            "zh-TW": "新增下載：一次貼上多個連結",
+            "en": "Add downloads: paste several links at once"
+          },
+          "width": 1280,
+          "height": 800
+        },
+        {
+          "src": {
+            "zh-TW": "https://zoosewu.github.io/apex-code/screenshots/zoo-downloader/04-modules.zh-TW.png",
+            "en": "https://zoosewu.github.io/apex-code/screenshots/zoo-downloader/04-modules.en.png"
+          },
+          "caption": {
+            "zh-TW": "網站模組：從 marketplace 安裝，支援需要登入的網站",
+            "en": "Site modules: installed from a marketplace, for sites that need an account"
+          },
           "width": 1280,
           "height": 800
         }
@@ -141,8 +308,16 @@
       },
       "status": "active",
       "upstream": null,
-      "platforms": ["windows", "macos", "linux"],
-      "stack": ["Rust", "Tauri", "Svelte"],
+      "platforms": [
+        "windows",
+        "macos",
+        "linux"
+      ],
+      "stack": [
+        "Rust",
+        "Tauri",
+        "Svelte"
+      ],
       "version": null,
       "license": null,
       "links": {
@@ -167,8 +342,13 @@
       },
       "status": "active",
       "upstream": null,
-      "platforms": ["windows"],
-      "stack": ["Rust", "Slint"],
+      "platforms": [
+        "windows"
+      ],
+      "stack": [
+        "Rust",
+        "Slint"
+      ],
       "version": "v0.1.2",
       "license": "MIT",
       "links": {
@@ -179,10 +359,62 @@
         {
           "type": "download",
           "url": "https://github.com/zoosewu/z-overlay/releases/latest",
-          "label": { "zh-TW": "下載 z-overlay.exe", "en": "Download z-overlay.exe" }
+          "label": {
+            "zh-TW": "下載 z-overlay.exe",
+            "en": "Download z-overlay.exe"
+          }
         }
       ],
-      "screenshots": [],
+      "screenshots": [
+        {
+          "src": {
+            "zh-TW": "https://zoosewu.github.io/apex-code/screenshots/z-overlay/01-overlay-editor.zh-TW.png",
+            "en": "https://zoosewu.github.io/apex-code/screenshots/z-overlay/01-overlay-editor.en.png"
+          },
+          "caption": {
+            "zh-TW": "Overlay 編輯器：群組與 overlay 的階層清單，右側預覽",
+            "en": "Overlay editor: overlays and groups as a hierarchy, with a preview"
+          },
+          "width": 1280,
+          "height": 800
+        },
+        {
+          "src": {
+            "zh-TW": "https://zoosewu.github.io/apex-code/screenshots/z-overlay/02-overlay-details.zh-TW.png",
+            "en": "https://zoosewu.github.io/apex-code/screenshots/z-overlay/02-overlay-details.en.png"
+          },
+          "caption": {
+            "zh-TW": "按右鍵開啟 overlay 的詳細參數",
+            "en": "Right-click an overlay for its details"
+          },
+          "width": 1280,
+          "height": 800
+        },
+        {
+          "src": {
+            "zh-TW": "https://zoosewu.github.io/apex-code/screenshots/z-overlay/03-applications.zh-TW.png",
+            "en": "https://zoosewu.github.io/apex-code/screenshots/z-overlay/03-applications.en.png"
+          },
+          "caption": {
+            "zh-TW": "依應用程式管理 overlay",
+            "en": "Overlays managed per application"
+          },
+          "width": 1280,
+          "height": 800
+        },
+        {
+          "src": {
+            "zh-TW": "https://zoosewu.github.io/apex-code/screenshots/z-overlay/04-settings.zh-TW.png",
+            "en": "https://zoosewu.github.io/apex-code/screenshots/z-overlay/04-settings.en.png"
+          },
+          "caption": {
+            "zh-TW": "設定：開機啟動、語言與群組快捷鍵",
+            "en": "Settings: startup, language and group hotkeys"
+          },
+          "width": 1280,
+          "height": 800
+        }
+      ],
       "related": [],
       "updatedAt": "2026-11-05"
     },
@@ -199,8 +431,15 @@
       },
       "status": "active",
       "upstream": null,
-      "platforms": ["docker"],
-      "stack": ["Go", "Python", "PyTorch", "FFmpeg"],
+      "platforms": [
+        "docker"
+      ],
+      "stack": [
+        "Go",
+        "Python",
+        "PyTorch",
+        "FFmpeg"
+      ],
       "version": null,
       "license": "AGPL-3.0",
       "links": {
@@ -210,11 +449,65 @@
         {
           "type": "docker",
           "url": "https://github.com/zoosewu/kara-creator#readme",
-          "label": { "zh-TW": "用 Docker Compose 自架", "en": "Self-host with Docker Compose" }
+          "label": {
+            "zh-TW": "用 Docker Compose 自架",
+            "en": "Self-host with Docker Compose"
+          }
         }
       ],
-      "screenshots": [],
-      "related": ["zkaraver"],
+      "screenshots": [
+        {
+          "src": {
+            "zh-TW": "https://zoosewu.github.io/apex-code/screenshots/kara-creator/01-library.png",
+            "en": "https://zoosewu.github.io/apex-code/screenshots/kara-creator/01-library.png"
+          },
+          "caption": {
+            "zh-TW": "曲庫：資料夾整理、每首歌的處理進度與播放",
+            "en": "Library: folders, per-song progress and playback"
+          },
+          "width": 1280,
+          "height": 800
+        },
+        {
+          "src": {
+            "zh-TW": "https://zoosewu.github.io/apex-code/screenshots/kara-creator/02-studio.png",
+            "en": "https://zoosewu.github.io/apex-code/screenshots/kara-creator/02-studio.png"
+          },
+          "caption": {
+            "zh-TW": "播放畫面：邊聽邊調整每句的時間，逐字填色的字幕與假名、翻譯即時預覽",
+            "en": "Studio: adjust line timing while listening, with live word-by-word subtitles, furigana and translations"
+          },
+          "width": 1280,
+          "height": 800
+        },
+        {
+          "src": {
+            "zh-TW": "https://zoosewu.github.io/apex-code/screenshots/kara-creator/03-lyrics-editor.png",
+            "en": "https://zoosewu.github.io/apex-code/screenshots/kara-creator/03-lyrics-editor.png"
+          },
+          "caption": {
+            "zh-TW": "歌詞編輯器：演唱者、讀音、翻譯一句一句編輯",
+            "en": "Lyrics editor: singers, readings and translations line by line"
+          },
+          "width": 1280,
+          "height": 800
+        },
+        {
+          "src": {
+            "zh-TW": "https://zoosewu.github.io/apex-code/screenshots/kara-creator/04-settings.png",
+            "en": "https://zoosewu.github.io/apex-code/screenshots/kara-creator/04-settings.png"
+          },
+          "caption": {
+            "zh-TW": "設定：字幕大小與字型，即時預覽",
+            "en": "Settings: subtitle size and fonts with a live preview"
+          },
+          "width": 1280,
+          "height": 800
+        }
+      ],
+      "related": [
+        "zkaraver"
+      ],
       "updatedAt": "2026-11-03"
     },
     {
@@ -230,8 +523,14 @@
       },
       "status": "active",
       "upstream": null,
-      "platforms": ["docker"],
-      "stack": ["Go", "Svelte", "FFmpeg"],
+      "platforms": [
+        "docker"
+      ],
+      "stack": [
+        "Go",
+        "Svelte",
+        "FFmpeg"
+      ],
       "version": null,
       "license": null,
       "links": {
@@ -241,44 +540,54 @@
         {
           "type": "docker",
           "url": "https://github.com/zoosewu/zkaraver#readme",
-          "label": { "zh-TW": "用 Docker 自架", "en": "Self-host with Docker" }
+          "label": {
+            "zh-TW": "用 Docker 自架",
+            "en": "Self-host with Docker"
+          }
         }
       ],
-      "screenshots": [],
-      "related": ["kara-creator"],
-      "updatedAt": "2026-11-13"
-    },
-    {
-      "id": "vscode-project-manager",
-      "name": "Project Manager (zoo)",
-      "tagline": {
-        "zh-TW": "VS Code 專案管理擴充，支援群組階層與拖曳排序",
-        "en": "A VS Code project manager extension with nested groups and drag-and-drop ordering"
-      },
-      "description": {
-        "zh-TW": "以 alefragnani/vscode-project-manager 為基礎的分支，發布為 zoosewu.project-manager-zoo。加入群組階層、拖曳排序、側邊欄群組檢視與每週自動更新，透過 GitHub Releases 發布 VSIX。",
-        "en": "A fork of alefragnani/vscode-project-manager published as zoosewu.project-manager-zoo. Adds nested groups, drag-and-drop ordering, a grouped Side Bar view and weekly auto-update, distributed as a VSIX on GitHub Releases."
-      },
-      "status": "active",
-      "upstream": "https://github.com/alefragnani/vscode-project-manager",
-      "platforms": ["vscode"],
-      "stack": ["TypeScript"],
-      "version": "v13.5.0",
-      "license": "GPL-3.0",
-      "links": {
-        "repo": "https://github.com/zoosewu/vscode-project-manager",
-        "releases": "https://github.com/zoosewu/vscode-project-manager/releases"
-      },
-      "install": [
+      "screenshots": [
         {
-          "type": "download",
-          "url": "https://github.com/zoosewu/vscode-project-manager/releases/latest",
-          "label": { "zh-TW": "下載 VSIX", "en": "Download VSIX" }
+          "src": {
+            "zh-TW": "https://zoosewu.github.io/apex-code/screenshots/zkaraver/01-tv-player.png",
+            "en": "https://zoosewu.github.io/apex-code/screenshots/zkaraver/01-tv-player.png"
+          },
+          "caption": {
+            "zh-TW": "電視播放畫面：左上角是點歌 QR code 和下一首",
+            "en": "TV player: the song-request QR code and the next song sit in the top-left corner"
+          },
+          "width": 1280,
+          "height": 800
+        },
+        {
+          "src": {
+            "zh-TW": "https://zoosewu.github.io/apex-code/screenshots/zkaraver/02-phone-request.png",
+            "en": "https://zoosewu.github.io/apex-code/screenshots/zkaraver/02-phone-request.png"
+          },
+          "caption": {
+            "zh-TW": "手機點歌：依歌手、資料夾瀏覽曲庫，查看與管理佇列",
+            "en": "Requesting songs from a phone: browse by artist or folder, then check the queue"
+          },
+          "width": 1280,
+          "height": 800
+        },
+        {
+          "src": {
+            "zh-TW": "https://zoosewu.github.io/apex-code/screenshots/zkaraver/03-admin.png",
+            "en": "https://zoosewu.github.io/apex-code/screenshots/zkaraver/03-admin.png"
+          },
+          "caption": {
+            "zh-TW": "管理頁面：曲庫掃描、房間、播放控制與佇列管理",
+            "en": "Admin page: library scan, rooms, playback controls and queue management"
+          },
+          "width": 1280,
+          "height": 800
         }
       ],
-      "screenshots": [],
-      "related": [],
-      "updatedAt": "2026-11-05"
+      "related": [
+        "kara-creator"
+      ],
+      "updatedAt": "2026-11-13"
     },
     {
       "id": "ani-gamer-history",
@@ -293,8 +602,14 @@
       },
       "status": "active",
       "upstream": null,
-      "platforms": ["browser"],
-      "stack": ["TypeScript", "React", "Tampermonkey"],
+      "platforms": [
+        "browser"
+      ],
+      "stack": [
+        "TypeScript",
+        "React",
+        "Tampermonkey"
+      ],
       "version": "0.10.0",
       "license": null,
       "links": {
@@ -305,10 +620,62 @@
         {
           "type": "userscript",
           "url": "https://github.com/zoosewu/ani-gamer-history/releases/latest/download/ani-gamer-history.user.js",
-          "label": { "zh-TW": "安裝腳本（需要 Tampermonkey）", "en": "Install script (requires Tampermonkey)" }
+          "label": {
+            "zh-TW": "安裝腳本（需要 Tampermonkey）",
+            "en": "Install script (requires Tampermonkey)"
+          }
         }
       ],
-      "screenshots": [],
+      "screenshots": [
+        {
+          "src": {
+            "zh-TW": "https://zoosewu.github.io/apex-code/screenshots/ani-gamer-history/01-home-history.webp",
+            "en": "https://zoosewu.github.io/apex-code/screenshots/ani-gamer-history/01-home-history.webp"
+          },
+          "caption": {
+            "zh-TW": "動畫瘋首頁下方的本機歷史紀錄，依時間排序並可加入最愛",
+            "en": "Local watch history added below the Bahamut Anime home page, sorted by time with favorites pinned"
+          },
+          "width": 1280,
+          "height": 800
+        },
+        {
+          "src": {
+            "zh-TW": "https://zoosewu.github.io/apex-code/screenshots/ani-gamer-history/02-settings-sync.png",
+            "en": "https://zoosewu.github.io/apex-code/screenshots/ani-gamer-history/02-settings-sync.png"
+          },
+          "caption": {
+            "zh-TW": "同步設定：透過 GitHub Private Repository 在多台電腦之間同步",
+            "en": "Sync settings: keep the history in sync across computers through a private GitHub repository"
+          },
+          "width": 1280,
+          "height": 800
+        },
+        {
+          "src": {
+            "zh-TW": "https://zoosewu.github.io/apex-code/screenshots/ani-gamer-history/03-settings-features.png",
+            "en": "https://zoosewu.github.io/apex-code/screenshots/ani-gamer-history/03-settings-features.png"
+          },
+          "caption": {
+            "zh-TW": "功能設定：可以關閉分集清單上的上次觀看標記",
+            "en": "Feature settings: the last-watched markers can be turned off per site"
+          },
+          "width": 1280,
+          "height": 800
+        },
+        {
+          "src": {
+            "zh-TW": "https://zoosewu.github.io/apex-code/screenshots/ani-gamer-history/04-episode-bookmark.png",
+            "en": "https://zoosewu.github.io/apex-code/screenshots/ani-gamer-history/04-episode-bookmark.png"
+          },
+          "caption": {
+            "zh-TW": "分集清單上的書籤標出本機紀錄看到的那一集",
+            "en": "A bookmark on the episode list marks the episode kept in the local history"
+          },
+          "width": 1280,
+          "height": 800
+        }
+      ],
       "related": [],
       "updatedAt": "2026-09-18"
     }

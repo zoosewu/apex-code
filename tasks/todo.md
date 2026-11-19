@@ -24,9 +24,10 @@
 - [x] 指引版本化（apex-code-integration 標記、變更紀錄）、相容舊段落、放寬截圖規格
 - [x] tools/audit.py + tools/sources.json：檢查各專案接入狀態（含反向測試）
 - [x] CLAUDE.md：指引維護規則（升版 → 提醒；改完 → audit）
-- [ ] 各專案接入：已完成 zing-explore、zoo-type、zoo-downloader、z-overlay、zkaraver（karaver 尚未 commit）；
-      未做 waypoint、kara-creator、vscode-project-manager、ani-gamer-history
-- [ ] 同步各專案截圖進 API
+- [x] vscode-project-manager 移出範圍（API 1.0.1）
+- [x] 同步 7 個專案截圖（tools/sync_screenshots.py），逐張檢查無個人資料
+- [ ] waypoint 尚未接入
+- [ ] ani-gamer-history 的 chore/apex-code 合併到 master 後，sources 改回預設分支
 - [ ] 使用者指定正式排序
 - [ ] 決定給其他專案的渲染方式（元件／純文字）
 
