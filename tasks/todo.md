@@ -19,7 +19,7 @@
 - [x] tools/check.py 驗證（含反向測試）
 - [x] 本機預覽驗證（桌面、英文、360px 無溢出）
 - [x] git init + commit
-- [ ] 建立 GitHub repo `zoosewu/apex-code`、push、開啟 Pages（使用者）
+- [x] 建立 GitHub repo `zoosewu/apex-code`、push（使用者）
 - [x] docs/INTEGRATION.md：給各專案的單一入口（截圖 + CLAUDE.md 段落 + 回報）
 - [x] 指引版本化（apex-code-integration 標記、變更紀錄）、相容舊段落、放寬截圖規格
 - [x] tools/audit.py + tools/sources.json：檢查各專案接入狀態（含反向測試）
