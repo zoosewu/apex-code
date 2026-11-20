@@ -6,10 +6,10 @@
 - API：靜態 JSON；semver，路徑依主版號 `api/v1/`；v1 內只新增；破壞性變更開 v2，舊版同步更新 6 個月後凍結
 - 語言：中英雙語
 - fork：只標記（`upstream`）；waypoint 視為原創，連結指向 zoosewu
-- 排序：陣列順序，使用者指定（目前暫排）
+- 排序：陣列順序，使用者指定：zing、downloader、waypoint、overlay、type、karaver、kara-creator、ani
 - 頁面：只做卡片列表
 - 截圖：方案 B，各專案存 `docs/screenshots/`，同步時複製（docs/SCREENSHOTS.md）
-- 渲染方式：先只提供 JSON + 文件，之後看其他專案再決定
+- 渲染方式：各專案自行實作，apex-code 只提供指引
 
 ## 待辦
 - [x] api/v1/projects.json、schema.json、api/index.json
