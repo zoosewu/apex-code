@@ -99,19 +99,58 @@ t(project.screenshots[0]?.src);  // 封面圖網址
 const others = projects.filter((p) => p.id !== 'zoo-type');
 ```
 
-### 最小的卡片渲染
+## 顯示清單
+
+畫面怎麼設計由各專案自己決定。只要處理好下面這些情況，資料更新時就不會出問題。
+
+### 一定要處理
+
+| 情況 | 做法 |
+|---|---|
+| 讀取失敗（離線、逾時、格式錯誤） | 整個區塊隱藏，不影響本專案其他功能；不要顯示錯誤訊息給使用者 |
+| 不認得的欄位或選項值 | 略過。例如 `platforms` 出現新值時，那個值不顯示就好 |
+| `screenshots` 是空陣列 | 不顯示圖片，或用自己的預設圖 |
+| `install` 是空陣列 | 只顯示原始碼連結（`links.repo`） |
+| `version`、`license` 是 `null` | 不顯示 |
+| 清單包含本專案自己 | 用 `id` 排除 |
+| 專案數量會增減 | 不要假設固定數量或固定 id |
+
+### 建議
+
+- **順序**：照陣列順序顯示，不要自己排序。
+- **語言**：依本專案的介面語言選 `zh-TW` 或 `en`，其他語言用 `en`。
+- **最少顯示**：`name` + `tagline` + 連到 `links.repo`。空間夠再加封面圖（`screenshots[0]`）和第一個 `install` 按鈕。
+- **快取**：資料很少變動，可以快取一天；讀取失敗時可以改用上次快取的資料。
+- **桌面程式或沒有網路的環境**：可以在建置時抓一份 JSON 打包進去，執行時再嘗試更新。
+- **網址**：只用 `/api/v1/` 這個路徑，不要直接引用 `screenshots/` 底下的圖片路徑，因為檔名可能隨同步改變；圖片網址一律從 API 取得。
+
+### 範例
 
 ```js
-container.innerHTML = '';
-for (const p of others) {
-  const a = document.createElement('a');
-  a.href = p.links.repo;
-  a.textContent = `${p.name} — ${t(p.tagline)}`;
-  container.append(a);
+const API = 'https://zoosewu.github.io/apex-code/api/v1/projects.json';
+const SELF = 'zoo-type'; // 本專案的 id
+
+async function loadOtherProjects(lang) {
+  try {
+    const res = await fetch(API);
+    if (!res.ok) return [];
+    const { projects } = await res.json();
+    const t = (v) => v?.[lang] ?? v?.en ?? '';
+    return projects
+      .filter((p) => p.id !== SELF)
+      .map((p) => ({
+        name: p.name,
+        tagline: t(p.tagline),
+        url: p.links.repo,
+        cover: p.screenshots[0] ? t(p.screenshots[0].src) : null,
+      }));
+  } catch {
+    return []; // 讀不到就不顯示
+  }
 }
 ```
 
-完整的渲染方式可以參考本站的 [`assets/app.js`](../assets/app.js)，它本身就是這支 API 的使用端。
+完整的卡片渲染可以參考本站的 [`assets/app.js`](../assets/app.js)，它本身就是這支 API 的使用端。
 
 ## 快取
 

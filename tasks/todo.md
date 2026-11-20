@@ -28,8 +28,8 @@
 - [x] 同步 7 個專案截圖（tools/sync_screenshots.py），逐張檢查無個人資料
 - [ ] waypoint 尚未接入
 - [ ] ani-gamer-history 的 chore/apex-code 合併到 master 後，sources 改回預設分支
-- [ ] 使用者指定正式排序
-- [ ] 決定給其他專案的渲染方式（元件／純文字）
+- [x] 使用者指定正式排序（API 1.0.2）
+- [x] 渲染方式：各專案自行實作，apex-code 只提供指引（docs/API.md「顯示清單」）
 
 ## Review
 - 9 個專案資料完成，驗證通過；只有 zoo-downloader 有截圖（取自 store/screenshots，中英各 3 張）。

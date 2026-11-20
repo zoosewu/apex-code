@@ -8,11 +8,6 @@
       "note": "有英文、日文 README"
     },
     {
-      "id": "zoo-type",
-      "local": "../zct",
-      "branch": "main"
-    },
-    {
       "id": "zoo-downloader",
       "local": "../zoo-downloader",
       "branch": "main",
@@ -30,16 +25,21 @@
       "branch": "main"
     },
     {
-      "id": "kara-creator",
-      "local": "../kara-creator",
-      "branch": "main",
-      "note": "自架，無 Release"
+      "id": "zoo-type",
+      "local": "../zct",
+      "branch": "main"
     },
     {
       "id": "zkaraver",
       "local": "../karaver",
       "branch": "main",
       "note": "自架，Docker 映像在 ghcr.io，無 Release"
+    },
+    {
+      "id": "kara-creator",
+      "local": "../kara-creator",
+      "branch": "main",
+      "note": "自架，無 Release"
     },
     {
       "id": "ani-gamer-history",

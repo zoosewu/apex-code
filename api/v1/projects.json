@@ -1,7 +1,7 @@
 {
   "$schema": "https://zoosewu.github.io/apex-code/api/v1/schema.json",
-  "apiVersion": "1.0.1",
-  "updatedAt": "2026-11-19",
+  "apiVersion": "1.0.2",
+  "updatedAt": "2026-11-20",
   "locales": [
     "zh-TW",
     "en"
@@ -109,97 +109,6 @@
       ],
       "related": [],
       "updatedAt": "2026-11-17"
-    },
-    {
-      "id": "zoo-type",
-      "name": "動物園輸入法 zoo-type",
-      "tagline": {
-        "zh-TW": "大千排列的繁體注音輸入法",
-        "en": "A Traditional Chinese Zhuyin input method with the standard (Dachen) layout"
-      },
-      "description": {
-        "zh-TW": "Rust 核心，支援 Windows 10 / 11 與 macOS 15 以上（初版）。中英混打、自訂縮寫、Emoji、重新選字、詞庫與學習紀錄，設定可依 App 分別調整。",
-        "en": "A Rust core for Windows 10 / 11 and macOS 15+ (early version). Mixed Chinese and English typing, custom abbreviations, emoji, reconverting committed text, user dictionaries and learning, with per-app rules."
-      },
-      "status": "active",
-      "upstream": null,
-      "platforms": [
-        "windows",
-        "macos"
-      ],
-      "stack": [
-        "Rust",
-        "TSF",
-        "InputMethodKit"
-      ],
-      "version": "v0.1.4",
-      "license": "MIT OR Apache-2.0",
-      "links": {
-        "repo": "https://github.com/zoosewu/zoo-type",
-        "releases": "https://github.com/zoosewu/zoo-type/releases"
-      },
-      "install": [
-        {
-          "type": "download",
-          "url": "https://github.com/zoosewu/zoo-type/releases/latest",
-          "label": {
-            "zh-TW": "下載安裝檔（Windows / macOS）",
-            "en": "Download installer (Windows / macOS)"
-          }
-        }
-      ],
-      "screenshots": [
-        {
-          "src": {
-            "zh-TW": "https://zoosewu.github.io/apex-code/screenshots/zoo-type/01-candidates.png",
-            "en": "https://zoosewu.github.io/apex-code/screenshots/zoo-type/01-candidates.png"
-          },
-          "caption": {
-            "zh-TW": "打字時的候選窗",
-            "en": "Candidate window while typing"
-          },
-          "width": 1280,
-          "height": 800
-        },
-        {
-          "src": {
-            "zh-TW": "https://zoosewu.github.io/apex-code/screenshots/zoo-type/02-typing-popup.png",
-            "en": "https://zoosewu.github.io/apex-code/screenshots/zoo-type/02-typing-popup.png"
-          },
-          "caption": {
-            "zh-TW": "組字區顯示按下的字母，注音與常用字顯示在小視窗",
-            "en": "Composition shows the typed keys; bopomofo and common characters appear in a popup"
-          },
-          "width": 1280,
-          "height": 800
-        },
-        {
-          "src": {
-            "zh-TW": "https://zoosewu.github.io/apex-code/screenshots/zoo-type/03-settings.png",
-            "en": "https://zoosewu.github.io/apex-code/screenshots/zoo-type/03-settings.png"
-          },
-          "caption": {
-            "zh-TW": "設定：一般",
-            "en": "Settings: General"
-          },
-          "width": 1280,
-          "height": 800
-        },
-        {
-          "src": {
-            "zh-TW": "https://zoosewu.github.io/apex-code/screenshots/zoo-type/04-appearance.png",
-            "en": "https://zoosewu.github.io/apex-code/screenshots/zoo-type/04-appearance.png"
-          },
-          "caption": {
-            "zh-TW": "設定：外觀，候選窗即時預覽",
-            "en": "Settings: Appearance with a live candidate window preview"
-          },
-          "width": 1280,
-          "height": 800
-        }
-      ],
-      "related": [],
-      "updatedAt": "2026-11-18"
     },
     {
       "id": "zoo-downloader",
@@ -419,6 +328,176 @@
       "updatedAt": "2026-11-05"
     },
     {
+      "id": "zoo-type",
+      "name": "動物園輸入法 zoo-type",
+      "tagline": {
+        "zh-TW": "大千排列的繁體注音輸入法",
+        "en": "A Traditional Chinese Zhuyin input method with the standard (Dachen) layout"
+      },
+      "description": {
+        "zh-TW": "Rust 核心，支援 Windows 10 / 11 與 macOS 15 以上（初版）。中英混打、自訂縮寫、Emoji、重新選字、詞庫與學習紀錄，設定可依 App 分別調整。",
+        "en": "A Rust core for Windows 10 / 11 and macOS 15+ (early version). Mixed Chinese and English typing, custom abbreviations, emoji, reconverting committed text, user dictionaries and learning, with per-app rules."
+      },
+      "status": "active",
+      "upstream": null,
+      "platforms": [
+        "windows",
+        "macos"
+      ],
+      "stack": [
+        "Rust",
+        "TSF",
+        "InputMethodKit"
+      ],
+      "version": "v0.1.4",
+      "license": "MIT OR Apache-2.0",
+      "links": {
+        "repo": "https://github.com/zoosewu/zoo-type",
+        "releases": "https://github.com/zoosewu/zoo-type/releases"
+      },
+      "install": [
+        {
+          "type": "download",
+          "url": "https://github.com/zoosewu/zoo-type/releases/latest",
+          "label": {
+            "zh-TW": "下載安裝檔（Windows / macOS）",
+            "en": "Download installer (Windows / macOS)"
+          }
+        }
+      ],
+      "screenshots": [
+        {
+          "src": {
+            "zh-TW": "https://zoosewu.github.io/apex-code/screenshots/zoo-type/01-candidates.png",
+            "en": "https://zoosewu.github.io/apex-code/screenshots/zoo-type/01-candidates.png"
+          },
+          "caption": {
+            "zh-TW": "打字時的候選窗",
+            "en": "Candidate window while typing"
+          },
+          "width": 1280,
+          "height": 800
+        },
+        {
+          "src": {
+            "zh-TW": "https://zoosewu.github.io/apex-code/screenshots/zoo-type/02-typing-popup.png",
+            "en": "https://zoosewu.github.io/apex-code/screenshots/zoo-type/02-typing-popup.png"
+          },
+          "caption": {
+            "zh-TW": "組字區顯示按下的字母，注音與常用字顯示在小視窗",
+            "en": "Composition shows the typed keys; bopomofo and common characters appear in a popup"
+          },
+          "width": 1280,
+          "height": 800
+        },
+        {
+          "src": {
+            "zh-TW": "https://zoosewu.github.io/apex-code/screenshots/zoo-type/03-settings.png",
+            "en": "https://zoosewu.github.io/apex-code/screenshots/zoo-type/03-settings.png"
+          },
+          "caption": {
+            "zh-TW": "設定：一般",
+            "en": "Settings: General"
+          },
+          "width": 1280,
+          "height": 800
+        },
+        {
+          "src": {
+            "zh-TW": "https://zoosewu.github.io/apex-code/screenshots/zoo-type/04-appearance.png",
+            "en": "https://zoosewu.github.io/apex-code/screenshots/zoo-type/04-appearance.png"
+          },
+          "caption": {
+            "zh-TW": "設定：外觀，候選窗即時預覽",
+            "en": "Settings: Appearance with a live candidate window preview"
+          },
+          "width": 1280,
+          "height": 800
+        }
+      ],
+      "related": [],
+      "updatedAt": "2026-11-18"
+    },
+    {
+      "id": "zkaraver",
+      "name": "zKaraver",
+      "tagline": {
+        "zh-TW": "自架的多房間卡拉 OK 點歌系統",
+        "en": "A self-hosted multi-room karaoke request system"
+      },
+      "description": {
+        "zh-TW": "手機掃 QR code 匿名點歌，電視或電腦開播放頁就自動播放。支援多房間、輪流制佇列、原唱與伴唱切換、升降 key，以及管理頁的踢人、點歌上限與演唱紀錄。",
+        "en": "Scan a QR code on your phone to queue songs anonymously, and open the player page on a TV or computer to start playing. Multiple rooms, round-robin queues, vocal/instrumental switching, key change, and an admin page with kicking, request limits and history."
+      },
+      "status": "active",
+      "upstream": null,
+      "platforms": [
+        "docker"
+      ],
+      "stack": [
+        "Go",
+        "Svelte",
+        "FFmpeg"
+      ],
+      "version": null,
+      "license": null,
+      "links": {
+        "repo": "https://github.com/zoosewu/zkaraver"
+      },
+      "install": [
+        {
+          "type": "docker",
+          "url": "https://github.com/zoosewu/zkaraver#readme",
+          "label": {
+            "zh-TW": "用 Docker 自架",
+            "en": "Self-host with Docker"
+          }
+        }
+      ],
+      "screenshots": [
+        {
+          "src": {
+            "zh-TW": "https://zoosewu.github.io/apex-code/screenshots/zkaraver/01-tv-player.png",
+            "en": "https://zoosewu.github.io/apex-code/screenshots/zkaraver/01-tv-player.png"
+          },
+          "caption": {
+            "zh-TW": "電視播放畫面：左上角是點歌 QR code 和下一首",
+            "en": "TV player: the song-request QR code and the next song sit in the top-left corner"
+          },
+          "width": 1280,
+          "height": 800
+        },
+        {
+          "src": {
+            "zh-TW": "https://zoosewu.github.io/apex-code/screenshots/zkaraver/02-phone-request.png",
+            "en": "https://zoosewu.github.io/apex-code/screenshots/zkaraver/02-phone-request.png"
+          },
+          "caption": {
+            "zh-TW": "手機點歌：依歌手、資料夾瀏覽曲庫，查看與管理佇列",
+            "en": "Requesting songs from a phone: browse by artist or folder, then check the queue"
+          },
+          "width": 1280,
+          "height": 800
+        },
+        {
+          "src": {
+            "zh-TW": "https://zoosewu.github.io/apex-code/screenshots/zkaraver/03-admin.png",
+            "en": "https://zoosewu.github.io/apex-code/screenshots/zkaraver/03-admin.png"
+          },
+          "caption": {
+            "zh-TW": "管理頁面：曲庫掃描、房間、播放控制與佇列管理",
+            "en": "Admin page: library scan, rooms, playback controls and queue management"
+          },
+          "width": 1280,
+          "height": 800
+        }
+      ],
+      "related": [
+        "kara-creator"
+      ],
+      "updatedAt": "2026-11-13"
+    },
+    {
       "id": "kara-creator",
       "name": "kara-creator",
       "tagline": {
@@ -509,85 +588,6 @@
         "zkaraver"
       ],
       "updatedAt": "2026-11-03"
-    },
-    {
-      "id": "zkaraver",
-      "name": "zKaraver",
-      "tagline": {
-        "zh-TW": "自架的多房間卡拉 OK 點歌系統",
-        "en": "A self-hosted multi-room karaoke request system"
-      },
-      "description": {
-        "zh-TW": "手機掃 QR code 匿名點歌，電視或電腦開播放頁就自動播放。支援多房間、輪流制佇列、原唱與伴唱切換、升降 key，以及管理頁的踢人、點歌上限與演唱紀錄。",
-        "en": "Scan a QR code on your phone to queue songs anonymously, and open the player page on a TV or computer to start playing. Multiple rooms, round-robin queues, vocal/instrumental switching, key change, and an admin page with kicking, request limits and history."
-      },
-      "status": "active",
-      "upstream": null,
-      "platforms": [
-        "docker"
-      ],
-      "stack": [
-        "Go",
-        "Svelte",
-        "FFmpeg"
-      ],
-      "version": null,
-      "license": null,
-      "links": {
-        "repo": "https://github.com/zoosewu/zkaraver"
-      },
-      "install": [
-        {
-          "type": "docker",
-          "url": "https://github.com/zoosewu/zkaraver#readme",
-          "label": {
-            "zh-TW": "用 Docker 自架",
-            "en": "Self-host with Docker"
-          }
-        }
-      ],
-      "screenshots": [
-        {
-          "src": {
-            "zh-TW": "https://zoosewu.github.io/apex-code/screenshots/zkaraver/01-tv-player.png",
-            "en": "https://zoosewu.github.io/apex-code/screenshots/zkaraver/01-tv-player.png"
-          },
-          "caption": {
-            "zh-TW": "電視播放畫面：左上角是點歌 QR code 和下一首",
-            "en": "TV player: the song-request QR code and the next song sit in the top-left corner"
-          },
-          "width": 1280,
-          "height": 800
-        },
-        {
-          "src": {
-            "zh-TW": "https://zoosewu.github.io/apex-code/screenshots/zkaraver/02-phone-request.png",
-            "en": "https://zoosewu.github.io/apex-code/screenshots/zkaraver/02-phone-request.png"
-          },
-          "caption": {
-            "zh-TW": "手機點歌：依歌手、資料夾瀏覽曲庫，查看與管理佇列",
-            "en": "Requesting songs from a phone: browse by artist or folder, then check the queue"
-          },
-          "width": 1280,
-          "height": 800
-        },
-        {
-          "src": {
-            "zh-TW": "https://zoosewu.github.io/apex-code/screenshots/zkaraver/03-admin.png",
-            "en": "https://zoosewu.github.io/apex-code/screenshots/zkaraver/03-admin.png"
-          },
-          "caption": {
-            "zh-TW": "管理頁面：曲庫掃描、房間、播放控制與佇列管理",
-            "en": "Admin page: library scan, rooms, playback controls and queue management"
-          },
-          "width": 1280,
-          "height": 800
-        }
-      ],
-      "related": [
-        "kara-creator"
-      ],
-      "updatedAt": "2026-11-13"
     },
     {
       "id": "ani-gamer-history",
