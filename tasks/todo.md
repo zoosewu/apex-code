@@ -27,9 +27,11 @@
 - [x] vscode-project-manager 移出範圍（API 1.0.1）
 - [x] 同步 7 個專案截圖（tools/sync_screenshots.py），逐張檢查無個人資料
 - [ ] waypoint 尚未接入
-- [ ] ani-gamer-history 的 chore/apex-code 合併到 master 後，sources 改回預設分支
+- [x] ani-gamer-history 的 chore/apex-code 已合併到 master，sources 用預設分支
 - [x] 使用者指定正式排序（API 1.0.2）
 - [x] 渲染方式：各專案自行實作，apex-code 只提供指引（docs/API.md「顯示清單」）
+- [x] 第一版發布（2026-11-28）：從 GitHub 同步 7 個專案截圖、更新版本／授權（AGPL-3.0-only）／日期（API 1.0.3）
+- [ ] 各專案的介紹文字（tagline、description、stack）尚未依最新 README 重新整理
 
 ## Review
 - 9 個專案資料完成，驗證通過；只有 zoo-downloader 有截圖（取自 store/screenshots，中英各 3 張）。

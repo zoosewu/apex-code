@@ -45,7 +45,7 @@
       "id": "ani-gamer-history",
       "local": null,
       "branch": "master",
-      "note": "Tampermonkey 腳本，tag 沒有 v 前綴；截圖目前在 chore/apex-code 分支，合併到 master 後改回預設"
+      "note": "Tampermonkey 腳本，tag 沒有 v 前綴"
     }
   ]
 }
