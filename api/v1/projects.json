@@ -1,7 +1,7 @@
 {
   "$schema": "https://zoosewu.github.io/apex-code/api/v1/schema.json",
-  "apiVersion": "1.0.3",
-  "updatedAt": "2026-11-28",
+  "apiVersion": "1.0.4",
+  "updatedAt": "2026-11-29",
   "locales": [
     "zh-TW",
     "en"
@@ -40,8 +40,8 @@
           "type": "download",
           "url": "https://github.com/zoosewu/zing-explore/releases/latest",
           "label": {
-            "zh-TW": "下載 Windows 版（zip）",
-            "en": "Download for Windows (zip)"
+            "zh-TW": "下載",
+            "en": "Download"
           }
         }
       ],
@@ -146,8 +146,8 @@
           "type": "download",
           "url": "https://github.com/zoosewu/zoo-downloader/releases/latest",
           "label": {
-            "zh-TW": "下載（Windows / macOS / Linux / 瀏覽器擴充）",
-            "en": "Download (Windows / macOS / Linux / browser extension)"
+            "zh-TW": "下載",
+            "en": "Download"
           }
         }
       ],
@@ -239,95 +239,6 @@
       "updatedAt": "2026-11-18"
     },
     {
-      "id": "z-overlay",
-      "name": "z-overlay",
-      "tagline": {
-        "zh-TW": "在指定程式上方疊加文字與圖片，用快捷鍵分組切換",
-        "en": "Text and image overlays on top of a chosen app, toggled in groups by hotkey"
-      },
-      "description": {
-        "zh-TW": "免安裝的 Windows 10 / 11 小工具。程式在前景時顯示可穿透滑鼠的文字與圖片，可分組並各自綁定快捷鍵。不需要系統管理員權限，也不注入或掛勾其他程式。",
-        "en": "A portable Windows 10 / 11 utility. While an app is in the foreground it shows click-through text and images, grouped and toggled by hotkey. Needs no administrator rights and never injects into or hooks other apps."
-      },
-      "status": "active",
-      "upstream": null,
-      "platforms": [
-        "windows"
-      ],
-      "stack": [
-        "Rust",
-        "Slint"
-      ],
-      "version": "v0.2.1",
-      "license": "AGPL-3.0-only",
-      "links": {
-        "repo": "https://github.com/zoosewu/z-overlay",
-        "releases": "https://github.com/zoosewu/z-overlay/releases"
-      },
-      "install": [
-        {
-          "type": "download",
-          "url": "https://github.com/zoosewu/z-overlay/releases/latest",
-          "label": {
-            "zh-TW": "下載 z-overlay.exe",
-            "en": "Download z-overlay.exe"
-          }
-        }
-      ],
-      "screenshots": [
-        {
-          "src": {
-            "zh-TW": "https://zoosewu.github.io/apex-code/screenshots/z-overlay/01-overlay-editor.zh-TW.png",
-            "en": "https://zoosewu.github.io/apex-code/screenshots/z-overlay/01-overlay-editor.en.png"
-          },
-          "caption": {
-            "zh-TW": "Overlay 編輯器：群組與 overlay 的階層清單，右側預覽",
-            "en": "Overlay editor: overlays and groups as a hierarchy, with a preview"
-          },
-          "width": 1280,
-          "height": 800
-        },
-        {
-          "src": {
-            "zh-TW": "https://zoosewu.github.io/apex-code/screenshots/z-overlay/02-overlay-details.zh-TW.png",
-            "en": "https://zoosewu.github.io/apex-code/screenshots/z-overlay/02-overlay-details.en.png"
-          },
-          "caption": {
-            "zh-TW": "按右鍵開啟 overlay 的詳細參數",
-            "en": "Right-click an overlay for its details"
-          },
-          "width": 1280,
-          "height": 800
-        },
-        {
-          "src": {
-            "zh-TW": "https://zoosewu.github.io/apex-code/screenshots/z-overlay/03-applications.zh-TW.png",
-            "en": "https://zoosewu.github.io/apex-code/screenshots/z-overlay/03-applications.en.png"
-          },
-          "caption": {
-            "zh-TW": "依應用程式管理 overlay",
-            "en": "Overlays managed per application"
-          },
-          "width": 1280,
-          "height": 800
-        },
-        {
-          "src": {
-            "zh-TW": "https://zoosewu.github.io/apex-code/screenshots/z-overlay/04-settings.zh-TW.png",
-            "en": "https://zoosewu.github.io/apex-code/screenshots/z-overlay/04-settings.en.png"
-          },
-          "caption": {
-            "zh-TW": "設定：開機啟動、語言與群組快捷鍵",
-            "en": "Settings: startup, language and group hotkeys"
-          },
-          "width": 1280,
-          "height": 800
-        }
-      ],
-      "related": [],
-      "updatedAt": "2026-11-28"
-    },
-    {
       "id": "zoo-type",
       "name": "動物園輸入法 zoo-type",
       "tagline": {
@@ -360,8 +271,8 @@
           "type": "download",
           "url": "https://github.com/zoosewu/zoo-type/releases/latest",
           "label": {
-            "zh-TW": "下載安裝檔（Windows / macOS）",
-            "en": "Download installer (Windows / macOS)"
+            "zh-TW": "下載",
+            "en": "Download"
           }
         }
       ],
@@ -419,6 +330,95 @@
       "updatedAt": "2026-11-28"
     },
     {
+      "id": "z-overlay",
+      "name": "z-overlay",
+      "tagline": {
+        "zh-TW": "在指定程式上方疊加文字與圖片，用快捷鍵分組切換",
+        "en": "Text and image overlays on top of a chosen app, toggled in groups by hotkey"
+      },
+      "description": {
+        "zh-TW": "免安裝的 Windows 10 / 11 小工具。程式在前景時顯示可穿透滑鼠的文字與圖片，可分組並各自綁定快捷鍵。不需要系統管理員權限，也不注入或掛勾其他程式。",
+        "en": "A portable Windows 10 / 11 utility. While an app is in the foreground it shows click-through text and images, grouped and toggled by hotkey. Needs no administrator rights and never injects into or hooks other apps."
+      },
+      "status": "active",
+      "upstream": null,
+      "platforms": [
+        "windows"
+      ],
+      "stack": [
+        "Rust",
+        "Slint"
+      ],
+      "version": "v0.2.1",
+      "license": "AGPL-3.0-only",
+      "links": {
+        "repo": "https://github.com/zoosewu/z-overlay",
+        "releases": "https://github.com/zoosewu/z-overlay/releases"
+      },
+      "install": [
+        {
+          "type": "download",
+          "url": "https://github.com/zoosewu/z-overlay/releases/latest",
+          "label": {
+            "zh-TW": "下載",
+            "en": "Download"
+          }
+        }
+      ],
+      "screenshots": [
+        {
+          "src": {
+            "zh-TW": "https://zoosewu.github.io/apex-code/screenshots/z-overlay/01-overlay-editor.zh-TW.png",
+            "en": "https://zoosewu.github.io/apex-code/screenshots/z-overlay/01-overlay-editor.en.png"
+          },
+          "caption": {
+            "zh-TW": "Overlay 編輯器：群組與 overlay 的階層清單，右側預覽",
+            "en": "Overlay editor: overlays and groups as a hierarchy, with a preview"
+          },
+          "width": 1280,
+          "height": 800
+        },
+        {
+          "src": {
+            "zh-TW": "https://zoosewu.github.io/apex-code/screenshots/z-overlay/02-overlay-details.zh-TW.png",
+            "en": "https://zoosewu.github.io/apex-code/screenshots/z-overlay/02-overlay-details.en.png"
+          },
+          "caption": {
+            "zh-TW": "按右鍵開啟 overlay 的詳細參數",
+            "en": "Right-click an overlay for its details"
+          },
+          "width": 1280,
+          "height": 800
+        },
+        {
+          "src": {
+            "zh-TW": "https://zoosewu.github.io/apex-code/screenshots/z-overlay/03-applications.zh-TW.png",
+            "en": "https://zoosewu.github.io/apex-code/screenshots/z-overlay/03-applications.en.png"
+          },
+          "caption": {
+            "zh-TW": "依應用程式管理 overlay",
+            "en": "Overlays managed per application"
+          },
+          "width": 1280,
+          "height": 800
+        },
+        {
+          "src": {
+            "zh-TW": "https://zoosewu.github.io/apex-code/screenshots/z-overlay/04-settings.zh-TW.png",
+            "en": "https://zoosewu.github.io/apex-code/screenshots/z-overlay/04-settings.en.png"
+          },
+          "caption": {
+            "zh-TW": "設定：開機啟動、語言與群組快捷鍵",
+            "en": "Settings: startup, language and group hotkeys"
+          },
+          "width": 1280,
+          "height": 800
+        }
+      ],
+      "related": [],
+      "updatedAt": "2026-11-28"
+    },
+    {
       "id": "zkaraver",
       "name": "zKaraver",
       "tagline": {
@@ -450,8 +450,8 @@
           "type": "docker",
           "url": "https://github.com/zoosewu/zkaraver#readme",
           "label": {
-            "zh-TW": "用 Docker 自架",
-            "en": "Self-host with Docker"
+            "zh-TW": "自架",
+            "en": "Self-host"
           }
         }
       ],
@@ -530,8 +530,8 @@
           "type": "docker",
           "url": "https://github.com/zoosewu/kara-creator#readme",
           "label": {
-            "zh-TW": "用 Docker Compose 自架",
-            "en": "Self-host with Docker Compose"
+            "zh-TW": "自架",
+            "en": "Self-host"
           }
         }
       ],
@@ -622,8 +622,8 @@
           "type": "userscript",
           "url": "https://github.com/zoosewu/ani-gamer-history/releases/latest/download/ani-gamer-history.user.js",
           "label": {
-            "zh-TW": "安裝腳本（需要 Tampermonkey）",
-            "en": "Install script (requires Tampermonkey)"
+            "zh-TW": "安裝腳本",
+            "en": "Install script"
           }
         }
       ],

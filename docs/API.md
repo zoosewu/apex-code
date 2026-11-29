@@ -114,12 +114,28 @@ const others = projects.filter((p) => p.id !== 'zoo-type');
 | `version`、`license` 是 `null` | 不顯示 |
 | 清單包含本專案自己 | 用 `id` 排除 |
 | 專案數量會增減 | 不要假設固定數量或固定 id |
+| 文字放不下（`tagline`、`description`） | 換行顯示完整內容，**不要用「…」截斷** |
+
+### 每張卡片要有的內容
+
+- `name` + `tagline`，點了開啟 `links.repo`。
+- **可執行的平台**（`platforms`），用下表的名稱，例如「Windows · macOS」。不認得的值略過。
+- 清單旁邊放「查看全部」（See all），開啟 <https://zoosewu.github.io/apex-code/>。
+
+| `platforms` 值 | zh-TW | en |
+|---|---|---|
+| `windows` | Windows | Windows |
+| `macos` | macOS | macOS |
+| `linux` | Linux | Linux |
+| `browser` | 瀏覽器 | Browser |
+| `vscode` | VS Code | VS Code |
+| `docker` | Docker | Docker |
 
 ### 建議
 
 - **順序**：照陣列順序顯示，不要自己排序。
 - **語言**：依本專案的介面語言選 `zh-TW` 或 `en`，其他語言用 `en`。
-- **最少顯示**：`name` + `tagline` + 連到 `links.repo`。空間夠再加封面圖（`screenshots[0]`）和第一個 `install` 按鈕。
+- **空間夠再加**：封面圖（`screenshots[0]`）和第一個 `install` 按鈕。
 - **快取**：資料很少變動，可以快取一天；讀取失敗時可以改用上次快取的資料。
 - **桌面程式或沒有網路的環境**：可以在建置時抓一份 JSON 打包進去，執行時再嘗試更新。
 - **網址**：只用 `/api/v1/` 這個路徑，不要直接引用 `screenshots/` 底下的圖片路徑，因為檔名可能隨同步改變；圖片網址一律從 API 取得。
@@ -129,18 +145,24 @@ const others = projects.filter((p) => p.id !== 'zoo-type');
 ```js
 const API = 'https://zoosewu.github.io/apex-code/api/v1/projects.json';
 const SELF = 'zoo-type'; // 本專案的 id
+const ALL = 'https://zoosewu.github.io/apex-code/'; // 「查看全部」的連結
+const PLATFORMS = {
+  windows: 'Windows', macos: 'macOS', linux: 'Linux',
+  browser: { 'zh-TW': '瀏覽器', en: 'Browser' }, vscode: 'VS Code', docker: 'Docker',
+};
 
 async function loadOtherProjects(lang) {
   try {
     const res = await fetch(API);
     if (!res.ok) return [];
     const { projects } = await res.json();
-    const t = (v) => v?.[lang] ?? v?.en ?? '';
+    const t = (v) => (typeof v === 'string' ? v : v?.[lang] ?? v?.en ?? '');
     return projects
       .filter((p) => p.id !== SELF)
       .map((p) => ({
         name: p.name,
-        tagline: t(p.tagline),
+        tagline: t(p.tagline), // 顯示時換行，不要截斷
+        platforms: p.platforms.filter((id) => PLATFORMS[id]).map((id) => t(PLATFORMS[id])).join(' · '),
         url: p.links.repo,
         cover: p.screenshots[0] ? t(p.screenshots[0].src) : null,
       }));

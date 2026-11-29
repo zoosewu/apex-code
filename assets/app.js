@@ -57,13 +57,12 @@ function card(p) {
   $('.tagline').textContent = t(p.tagline);
   $('.description').textContent = t(p.description);
 
-  const chips = $('.chips');
-  for (const id of p.platforms) {
-    const label = PLATFORMS[id];
-    if (!label) continue; // 未知的值直接略過
-    chips.append(Object.assign(document.createElement('li'), { className: 'platform', textContent: t(label) }));
-  }
-  for (const s of p.stack) chips.append(Object.assign(document.createElement('li'), { textContent: s }));
+  const platforms = p.platforms.filter((id) => PLATFORMS[id]).map((id) => t(PLATFORMS[id])); // 未知的值直接略過
+  if (platforms.length) $('.platforms').textContent = platforms.join(' · ');
+  else $('.platforms').remove();
+
+  const stack = $('.stack');
+  for (const s of p.stack) stack.append(Object.assign(document.createElement('li'), { textContent: s }));
 
   const actions = $('.actions');
   for (const [i, item] of p.install.entries()) {
