@@ -39,7 +39,7 @@ API 版本是 semver `主.次.修`，寫在回應的 `apiVersion`。網址只帶
   "projects": [                       // 陣列順序就是建議的顯示順序
     {
       "id": "zing-explore",           // 穩定的識別字（= GitHub repo 名稱）
-      "name": "zing-explore",         // 專有名稱，不翻譯
+      "name": "Zing Explore",         // 顯示名稱：一般英文單字、首字大寫、空格分隔；不用 camelCase 或 kebab-case；不翻譯
       "tagline":     { "zh-TW": "…", "en": "…" },  // 一句話介紹
       "description": { "zh-TW": "…", "en": "…" },  // 兩三句的介紹
       "status": "active",             // active | maintained | paused | archived

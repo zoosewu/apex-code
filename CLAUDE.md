@@ -10,6 +10,7 @@ zoosewu 的專案介紹站（GitHub Pages：`https://zoosewu.github.io/apex-code
   改格式時同步更新 `api/v1/schema.json`、`docs/API.md`、`api/index.json`。
 - **網址**：API 內一律寫正式站的絕對網址（`https://zoosewu.github.io/apex-code/...`）。
 - **語言**：多語欄位必須同時有 `zh-TW` 和 `en`。
+- **名稱**：`name` 是一般英文（首字大寫、空格分隔，例如 `Zoo Downloader`），不用 camelCase、kebab-case 或中文；`id` 才用 repo 名稱。
 - **順序**：`projects` 陣列順序就是顯示順序，由使用者指定，不要自行重排。
 - **fork**：`upstream` 填 GitHub 上的 fork 來源；waypoint 由使用者認定為原創，`upstream` 保持 `null`。
 - **連結**：一律指向 `zoosewu` 的 repo（包含 waypoint）。

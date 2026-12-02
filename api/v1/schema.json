@@ -40,7 +40,7 @@
       "required": ["id", "name", "tagline", "description", "status", "upstream", "platforms", "stack", "version", "license", "links", "install", "screenshots", "related", "updatedAt"],
       "properties": {
         "id": { "type": "string", "pattern": "^[a-z0-9][a-z0-9-]*$" },
-        "name": { "type": "string" },
+        "name": { "description": "Display name: plain English words in Title Case separated by spaces (e.g. \"Zoo Downloader\"), never camelCase or kebab-case.", "type": "string" },
         "tagline": { "$ref": "#/$defs/localized" },
         "description": { "$ref": "#/$defs/localized" },
         "status": { "enum": ["active", "maintained", "paused", "archived"] },

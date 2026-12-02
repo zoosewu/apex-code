@@ -76,6 +76,9 @@ def main() -> int:
             err(where, "id 重複")
         for p in data["projects"]:
             pw = f"{where}:{p['id']}"
+            # 名稱：一般英文，每個字首字大寫、空格分隔；不用 camelCase、kebab-case
+            if not re.fullmatch(r"[A-Z0-9][A-Za-z0-9]*( [A-Z0-9][A-Za-z0-9]*)*", p["name"]) or re.search(r"[a-z][A-Z]", p["name"]):
+                err(pw, f"name {p['name']!r} 要是一般英文（例如 Zoo Downloader），不用 camelCase、kebab-case")
             for r in p["related"]:
                 if r not in ids:
                     err(pw, f"related 找不到 {r}")
