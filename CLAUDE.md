@@ -15,7 +15,9 @@ zoosewu 的專案介紹站（GitHub Pages：`https://zoosewu.github.io/apex-code
 - **fork**：`upstream` 填 GitHub 上的 fork 來源；waypoint 由使用者認定為原創，`upstream` 保持 `null`。
 - **連結**：一律指向 `zoosewu` 的 repo（包含 waypoint）。
 
-## 接入指引的維護（docs/INTEGRATION.md、docs/SCREENSHOTS.md）
+## 接入指引的維護（docs/START.md、docs/INTEGRATION.md、docs/SCREENSHOTS.md）
+
+- **docs/START.md 是新專案的唯一入口**：串起 zoo-release 的 ADOPTION.md（發布、更新、UI、授權）、README 規則與本 repo 的 INTEGRATION.md。兩邊的指引新增或改名文件時，同步更新 START.md 的步驟表。START.md 本身不帶版本，各專案的版本仍看兩段標記。
 
 各專案依這兩份指引接入。使用者的要求：**指引盡量相容、避免更新；各專案只做必要的調整，其他都由 apex-code 負責。**
 

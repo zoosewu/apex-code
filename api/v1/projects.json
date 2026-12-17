@@ -1,7 +1,7 @@
 {
   "$schema": "https://zoosewu.github.io/apex-code/api/v1/schema.json",
-  "apiVersion": "1.0.5",
-  "updatedAt": "2026-12-02",
+  "apiVersion": "1.0.6",
+  "updatedAt": "2026-12-09",
   "locales": [
     "zh-TW",
     "en"
@@ -15,8 +15,8 @@
         "en": "A lightweight, fast and customizable file manager for Windows 11"
       },
       "description": {
-        "zh-TW": "以 Rust、Win32 與 Direct2D 打造，執行檔約 1 MB。支援多窗格與分頁、NTFS 全磁碟即時搜尋、批次重新命名、預覽窗格與縮圖檢視，並可用 Lua 擴充。",
-        "en": "Built with Rust, Win32 and Direct2D in about 1 MB. Split panes and tabs, instant whole-disk NTFS search, batch rename, a preview pane, thumbnail views and Lua scripting."
+        "zh-TW": "以 Rust、Win32 與 Direct2D 打造，執行檔約 1 MB。支援多窗格與分頁、NTFS 全磁碟即時搜尋、資料夾大小、批次重新命名、預覽窗格與縮圖檢視，並可用 Lua 擴充。",
+        "en": "Built with Rust, Win32 and Direct2D in about 1 MB. Split panes and tabs, instant whole-disk NTFS search, folder sizes, batch rename, a preview pane, thumbnail views and Lua scripting."
       },
       "status": "active",
       "upstream": null,
@@ -108,7 +108,7 @@
         }
       ],
       "related": [],
-      "updatedAt": "2026-11-28"
+      "updatedAt": "2026-12-07"
     },
     {
       "id": "zoo-downloader",
@@ -135,7 +135,7 @@
         "React",
         "TypeScript"
       ],
-      "version": "v0.7.0",
+      "version": "v0.8.0",
       "license": "AGPL-3.0-only",
       "links": {
         "repo": "https://github.com/zoosewu/zoo-downloader",
@@ -202,7 +202,7 @@
         }
       ],
       "related": [],
-      "updatedAt": "2026-11-28"
+      "updatedAt": "2026-12-08"
     },
     {
       "id": "waypoint",
@@ -227,16 +227,38 @@
         "Tauri",
         "Svelte"
       ],
-      "version": null,
-      "license": null,
+      "version": "v0.4.0",
+      "license": "AGPL-3.0-only",
       "links": {
         "repo": "https://github.com/zoosewu/waypoint",
         "releases": "https://github.com/zoosewu/waypoint/releases"
       },
-      "install": [],
-      "screenshots": [],
+      "install": [
+        {
+          "type": "download",
+          "url": "https://github.com/zoosewu/waypoint/releases/latest",
+          "label": {
+            "zh-TW": "下載",
+            "en": "Download"
+          }
+        }
+      ],
+      "screenshots": [
+        {
+          "src": {
+            "zh-TW": "https://zoosewu.github.io/apex-code/screenshots/waypoint/01-floating-note.zh-TW.png",
+            "en": "https://zoosewu.github.io/apex-code/screenshots/waypoint/01-floating-note.en.png"
+          },
+          "caption": {
+            "zh-TW": "在浮動筆記中用 Markdown 整理海岸步道路線、觀察點和出發前的清單。",
+            "en": "A floating Markdown note with a coastal trail route, observation stops and a pre-walk checklist."
+          },
+          "width": 1280,
+          "height": 800
+        }
+      ],
       "related": [],
-      "updatedAt": "2026-11-18"
+      "updatedAt": "2026-12-08"
     },
     {
       "id": "zoo-type",
@@ -260,7 +282,7 @@
         "TSF",
         "InputMethodKit"
       ],
-      "version": "v0.1.10",
+      "version": "v0.1.12",
       "license": "AGPL-3.0-only",
       "links": {
         "repo": "https://github.com/zoosewu/zoo-type",
@@ -327,7 +349,7 @@
         }
       ],
       "related": [],
-      "updatedAt": "2026-11-28"
+      "updatedAt": "2026-12-07"
     },
     {
       "id": "z-overlay",
@@ -349,7 +371,7 @@
         "Rust",
         "Slint"
       ],
-      "version": "v0.2.1",
+      "version": "v0.2.2",
       "license": "AGPL-3.0-only",
       "links": {
         "repo": "https://github.com/zoosewu/z-overlay",
@@ -413,10 +435,22 @@
           },
           "width": 1280,
           "height": 800
+        },
+        {
+          "src": {
+            "zh-TW": "https://zoosewu.github.io/apex-code/screenshots/z-overlay/05-about.zh-TW.png",
+            "en": "https://zoosewu.github.io/apex-code/screenshots/z-overlay/05-about.en.png"
+          },
+          "caption": {
+            "zh-TW": "關於：檢查更新與作者的其他專案",
+            "en": "About: update checks and more by the author"
+          },
+          "width": 1280,
+          "height": 800
         }
       ],
       "related": [],
-      "updatedAt": "2026-11-28"
+      "updatedAt": "2026-12-08"
     },
     {
       "id": "zkaraver",
@@ -439,7 +473,7 @@
         "Svelte",
         "FFmpeg"
       ],
-      "version": "v0.1.0",
+      "version": "v0.2.0",
       "license": "AGPL-3.0-only",
       "links": {
         "repo": "https://github.com/zoosewu/zkaraver",
@@ -496,7 +530,7 @@
       "related": [
         "kara-creator"
       ],
-      "updatedAt": "2026-11-28"
+      "updatedAt": "2026-12-08"
     },
     {
       "id": "kara-creator",
@@ -516,14 +550,16 @@
       ],
       "stack": [
         "Go",
+        "Svelte",
         "Python",
         "PyTorch",
         "FFmpeg"
       ],
-      "version": null,
+      "version": "v0.1.0",
       "license": "AGPL-3.0-only",
       "links": {
-        "repo": "https://github.com/zoosewu/kara-creator"
+        "repo": "https://github.com/zoosewu/kara-creator",
+        "releases": "https://github.com/zoosewu/kara-creator/releases"
       },
       "install": [
         {
@@ -588,7 +624,7 @@
       "related": [
         "zkaraver"
       ],
-      "updatedAt": "2026-11-26"
+      "updatedAt": "2026-12-08"
     },
     {
       "id": "ani-gamer-history",
@@ -598,8 +634,8 @@
         "en": "Keep your Bahamut Anime Crazy watch history forever"
       },
       "description": {
-        "zh-TW": "動畫瘋的觀看紀錄 90 天後就會消失。這個 Tampermonkey 腳本把紀錄存在本機，在分集清單標出上次看到哪裡，首頁顯示歷史與最愛，也能透過 GitHub 私人 repo 在多台電腦間同步。",
-        "en": "Anime Crazy drops watch history after 90 days. This Tampermonkey script keeps it locally, marks where you left off in the episode list, shows history and favourites on the home page, and syncs between computers through a private GitHub repository."
+        "zh-TW": "動畫瘋的觀看紀錄 90 天後就會消失。這個 Tampermonkey 腳本把紀錄存在本機，在分集清單標出上次看到哪裡，首頁顯示歷史與最愛，可以分資料夾整理、加筆記與搜尋，也能透過 GitHub 私人 repo 在多台電腦間同步。",
+        "en": "Anime Crazy drops watch history after 90 days. This Tampermonkey script keeps it locally, marks where you left off in the episode list, shows history and favourites on the home page with folders, notes and search, and syncs between computers through a private GitHub repository."
       },
       "status": "active",
       "upstream": null,
@@ -611,7 +647,7 @@
         "React",
         "Tampermonkey"
       ],
-      "version": "0.10.0",
+      "version": "0.11.0",
       "license": "AGPL-3.0-only",
       "links": {
         "repo": "https://github.com/zoosewu/ani-gamer-history",
@@ -678,7 +714,7 @@
         }
       ],
       "related": [],
-      "updatedAt": "2026-11-20"
+      "updatedAt": "2026-12-08"
     }
   ]
 }

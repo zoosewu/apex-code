@@ -26,15 +26,19 @@
 - [x] CLAUDE.md：指引維護規則（升版 → 提醒；改完 → audit）
 - [x] vscode-project-manager 移出範圍（API 1.0.1）
 - [x] 同步 7 個專案截圖（tools/sync_screenshots.py），逐張檢查無個人資料
-- [ ] waypoint 尚未接入
+- [x] waypoint 接入（2026-12-09 同步截圖、v0.4.0）
 - [x] ani-gamer-history 的 chore/apex-code 已合併到 master，sources 用預設分支
 - [x] 使用者指定正式排序（API 1.0.2）
 - [x] 渲染方式：各專案自行實作，apex-code 只提供指引（docs/API.md「顯示清單」）
 - [x] 第一版發布（2026-11-28）：從 GitHub 同步 7 個專案截圖、更新版本／授權（AGPL-3.0-only）／日期（API 1.0.3）
-- [ ] 各專案的介紹文字（tagline、description、stack）尚未依最新 README 重新整理
+- [x] 全部更新（2026-12-09，API 1.0.6）：版本、日期、截圖，依 README 補 Zing 資料夾大小、Ani 資料夾／筆記／搜尋、Kara Creator 加 Svelte
 
 ## Review
 - 9 個專案資料完成，驗證通過；只有 zoo-downloader 有截圖（取自 store/screenshots，中英各 3 張）。
 - waypoint：zoosewu 上沒有 Release，`version` 為 null、`install` 為空；GitHub 最後 push 是 2026-06-03，本機有之後的 commit 尚未推上去。
 - 授權未標示：zoo-downloader（README 徽章寫 MIT 但沒有 LICENSE 檔）、waypoint、zkaraver、ani-gamer-history。
 - Chrome 擴充未連線，改用 headless Edge 截圖驗證。
+
+## 待做（等使用者說「繼續」）
+- [ ] 2026-12-09 的「全部更新」（API 1.0.6）還沒 commit / push（等使用者指示）
+- [x] 單一入口（docs/START.md，放 apex-code、不升版）：讓新接入的專案一次拿到所有指引（zoo-release 的發布、自動更新、UI、授權，apex-code 的 INTEGRATION、SCREENSHOTS、API、README 名稱規則）。

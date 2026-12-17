@@ -3,6 +3,8 @@
 apex-code 是 zoosewu 的作品集與專案資料 API：<https://zoosewu.github.io/apex-code/>。
 這份文件寫給**被列入作品集的專案**（以及在那個專案工作的 AI 助手）。照下面的步驟做完即可，**不要修改 apex-code repo**，資料由 apex-code 那邊同步。
 
+新專案請從 [START.md](START.md) 開始：它串起這份文件與 zoo-release 的發布、更新、UI、授權指引。
+
 **目前的指引版本：v1**
 
 ## 步驟
